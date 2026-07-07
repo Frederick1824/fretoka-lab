@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FreToKa Lab crea soluciones web, digitalización, automatización y herramientas de back office para PyMEs y profesionales.">
+    <title>FreToKa Lab | Pequeño Laboratorio, Grandes Soluciones</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="home">
+    <header class="site-header">
+        <div class="nav-container">
+            <a class="brand" href="#inicio" aria-label="FreToKa Lab, inicio" data-i18n-aria-label="brand.ariaHome">Fre<span>To</span>Ka <small>Lab</small></a>
+            <div class="header-controls">
+            <nav aria-label="Navegación principal" data-i18n-aria-label="nav.ariaPrimary">
+                <ul>
+                    <li><a href="#inicio" class="active" data-i18n="nav.home">Inicio</a></li>
+                    <li><a href="#servicios" data-i18n="nav.services">Servicios</a></li>
+                    <li><a href="#laboratorio" data-i18n="nav.lab">El Lab</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher" aria-label="Selector de idioma" data-i18n-aria-label="language.ariaLabel">
+                <button type="button" class="language-option is-active" data-lang-option="es">🇦🇷 ES</button>
+                <button type="button" class="language-option" data-lang-option="en">🇺🇸 EN</button>
+            </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+    <div class="hero-slider" aria-hidden="true">
+        <img class="hero-slide active" src="assets/images/servicio-automatizacion.jpg" alt="">
+        <img class="hero-slide" src="assets/images/ftk-chip.png" alt="">
+        <img class="hero-slide" src="assets/images/servicio-back-office.jpg" alt="">
+    </div>
+
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-container">
+        <div class="hero-text">
+            <span class="eyebrow" data-i18n="home.hero.eyebrow">Tecnología aplicada a tu negocio</span>
+
+            <h1 class="hero-brand">
+                <span class="fre">Fre</span><span class="to">To</span><span class="ka">Ka</span>
+            </h1>
+
+            <h2 class="hero-subtitle" data-i18n-html="home.hero.subtitle">
+                Pequeño laboratorio,<br>
+                grandes soluciones.
+            </h2>
+
+            <p data-i18n="home.hero.description">
+                Unimos criterio humano, automatización e Inteligencia Artificial
+                para simplificar procesos y crear herramientas útiles para PyMEs
+                y profesionales.
+            </p>
+
+            <div class="hero-actions">
+                <a class="btn-primary" href="/contacto/" data-i18n="home.hero.primaryCta">
+                    Explorar servicios
+                    <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                </a>
+
+                <a class="btn-secondary" href="#laboratorio" data-i18n="home.hero.secondaryCta">
+                    Entrar al Lab
+                </a>
+            </div>
+        </div>
+    </div>
+        </section>
+
+        <section id="servicios" class="content-section services-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow" data-i18n="home.services.eyebrow">Lo que hacemos</span>
+                    <h2 class="section-title" data-i18n="home.services.title">Servicios</h2>
+                </div>
+                <p data-i18n="home.services.description">Soluciones concretas para ordenar, modernizar y hacer más eficiente el trabajo diario de tu negocio.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-card-image">
+                        <img src="assets/images/servicio-diseno-web.jpg" alt="Interfaces web adaptadas a distintos dispositivos" loading="lazy" data-i18n-alt="home.cards.web.alt">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-icon" aria-hidden="true"><i class="fa-solid fa-window-maximize"></i></span>
+                        <h3 data-i18n="home.cards.web.title">Diseño Web</h3>
+                        <p data-i18n="home.cards.web.description">Sitios modernos, claros y profesionales para mostrar tu marca, tus servicios y facilitar el contacto con tus clientes.</p>
+                        <a class="text-link" href="/servicios/diseno-web/" data-i18n="common.learnMore">Conocé más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card-image">
+                        <img src="assets/images/servicio-digitalizacion.jpg" alt="Documentos transformándose en un panel digital" loading="lazy" data-i18n-alt="home.cards.digitalization.alt">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-icon" aria-hidden="true"><i class="fa-solid fa-file-arrow-up"></i></span>
+                        <h3 data-i18n="home.cards.digitalization.title">Digitalización</h3>
+                        <p data-i18n="home.cards.digitalization.description">Convertimos planillas, formularios y procesos manuales en herramientas digitales más ordenadas, accesibles y fáciles de usar.</p>
+                        <a class="text-link" href="/servicios/digitalizacion/" data-i18n="common.learnMore">Conocé más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card-image">
+                        <img src="assets/images/servicio-automatizacion.jpg" alt="Flujo automatizado conectado con agenda y comunicaciones" loading="lazy" data-i18n-alt="home.cards.automation.alt">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-icon" aria-hidden="true"><i class="fa-solid fa-gears"></i></span>
+                        <h3 data-i18n="home.cards.automation.title">Automatización</h3>
+                        <p data-i18n="home.cards.automation.description">Reducimos tareas repetitivas mediante flujos simples que ahorran tiempo, bajan errores y mejoran el trabajo diario. Incluye gestión automática de turnos, agendas profesionales y recordatorios.</p>
+                        <a class="text-link" href="/servicios/automatizacion/" data-i18n="common.learnMore">Conocé más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card-image">
+                        <img src="assets/images/servicio-back-office.jpg" alt="Centro digital para administrar operaciones e información" loading="lazy" data-i18n-alt="home.cards.backoffice.alt">
+                    </div>
+                    <div class="service-card-content">
+                        <span class="service-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+                        <h3 data-i18n="home.cards.backoffice.title">Back Office</h3>
+                        <p data-i18n="home.cards.backoffice.description">Creamos herramientas internas para organizar información, controlar operaciones y tomar mejores decisiones.</p>
+                        <a class="text-link" href="/servicios/back-office/" data-i18n="common.learnMore">Conocé más <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="laboratorio" class="content-section lab-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow" data-i18n="home.lab.eyebrow">Nuestra fórmula</span>
+                    <h2 class="section-title" data-i18n="home.lab.title">Los Tres Pilares</h2>
+                </div>
+                <p data-i18n="home.lab.description">Criterio, estrategia y tecnología trabajando como un solo laboratorio.</p>
+            </div>
+            <div class="pillars-grid">
+                <article class="pillar-card">
+                    <span class="pillar-tag">FRE</span>
+                    <h3 data-i18n="home.lab.fre.title">Fede Montoro</h3>
+                    <p data-i18n="home.lab.fre.description">Lógica y criterio humano. El desarrollador que comprende las trabas de fondo del negocio.</p>
+                </article>
+                <article class="pillar-card">
+                    <span class="pillar-tag">TO</span>
+                    <h3 data-i18n="home.lab.to.title">Toto GPT</h3>
+                    <p data-i18n="home.lab.to.description">Estrategia e impulso creativo. Nuestro consultor conceptual instantáneo de alto impacto.</p>
+                </article>
+                <article class="pillar-card">
+                    <span class="pillar-tag">KA</span>
+                    <h3 data-i18n="home.lab.ka.title">Kanon Gemini</h3>
+                    <p data-i18n="home.lab.ka.description">Estructura robusta y código pesado. El motor técnico que escribe el backend y procesa tus datos.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand" href="#inicio">Fre<span>To</span>Ka <small>Lab</small></a>
+            <p data-i18n="footer.tagline">Soluciones digitales simples para problemas reales.</p>
+            <span>© 2026 FreToKa Lab</span>
+        </div>
+    </footer>
+
+    <script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Herramientas de back office para organizar información y controlar operaciones con FreToKa Lab.">
+    <title>Back Office | FreToKa Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body data-page="service-backoffice">
+    <header class="site-header">
+        <div class="nav-container">
+            <a class="brand" href="/" aria-label="FreToKa Lab, home" data-i18n-aria-label="brand.ariaRoot">Fre<span>To</span>Ka <small>Lab</small></a>
+            <div class="header-controls">
+                <nav aria-label="Navegación principal" data-i18n-aria-label="nav.ariaPrimary">
+                    <ul>
+                        <li><a href="/#inicio" data-i18n="nav.home">Inicio</a></li>
+                        <li><a href="/#servicios" class="active" data-i18n="nav.services">Servicios</a></li>
+                        <li><a href="/#laboratorio" data-i18n="nav.lab">El Lab</a></li>
+                    </ul>
+                </nav>
+                <div class="language-switcher" aria-label="Selector de idioma" data-i18n-aria-label="language.ariaLabel">
+                    <button type="button" class="language-option is-active" data-lang-option="es">🇦🇷 ES</button>
+                    <button type="button" class="language-option" data-lang-option="en">🇺🇸 EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="service-page">
+        <section class="service-hero">
+            <div class="service-hero-inner">
+                <div class="service-hero-copy">
+                    <p class="breadcrumb"><a href="/#servicios" data-i18n="nav.services">Servicios</a> / <span data-i18n="serviceBackoffice.breadcrumbCurrent">Back Office</span></p>
+                    <span class="eyebrow" data-i18n="serviceBackoffice.hero.eyebrow">Control para la operación diaria</span>
+                    <h1 data-i18n-html="serviceBackoffice.hero.title">Back<br><span>Office</span></h1>
+                    <p data-i18n="serviceBackoffice.hero.description">Creamos herramientas internas para organizar información, controlar operaciones y tomar mejores decisiones.</p>
+                    <div class="service-hero-actions">
+                        <a class="btn-primary" href="#que-incluye" data-i18n="common.viewIncludes">Ver qué incluye <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+                        <a class="btn-secondary" href="/#servicios" data-i18n="common.allServices">Todos los servicios</a>
+                    </div>
+                </div>
+                <div class="service-hero-media">
+                    <img src="/assets/images/servicio-back-office.jpg" alt="Centro de control digital para datos y operaciones internas" data-i18n-alt="serviceBackoffice.hero.alt">
+                </div>
+            </div>
+        </section>
+
+        <section class="service-content-section">
+            <div class="intro-grid">
+                <article class="info-card">
+                    <span class="eyebrow" data-i18n="common.whatWeSolve">Qué resolvemos</span>
+                    <h2 data-i18n="serviceBackoffice.solve.title">Operaciones que nadie puede ver completas.</h2>
+                    <p data-i18n="serviceBackoffice.solve.description">Centralizamos datos, estados y tareas para que el equipo sepa qué está pasando, qué falta y dónde necesita intervenir.</p>
+                </article>
+                <article class="info-card accent-card">
+                    <span class="eyebrow" data-i18n="common.forWho">Para quién es</span>
+                    <h2 data-i18n="serviceBackoffice.forWho.title">Equipos que necesitan más control sin sumar burocracia.</h2>
+                    <p data-i18n="serviceBackoffice.forWho.description">PyMEs, comercios y áreas administrativas que coordinan clientes, pedidos, casos, movimientos o indicadores desde varias herramientas.</p>
+                </article>
+            </div>
+
+            <div id="que-incluye" class="details-grid">
+                <article class="info-card">
+                    <span class="eyebrow" data-i18n="common.whatIncludes">Qué incluye</span>
+                    <h2 data-i18n="serviceBackoffice.includes.title">Una herramienta interna adaptada al negocio.</h2>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i><span data-i18n="serviceBackoffice.includes.item1">Panel central de operaciones</span></li>
+                        <li><i class="fa-solid fa-check"></i><span data-i18n="serviceBackoffice.includes.item2">Altas, bajas y edición de registros</span></li>
+                        <li><i class="fa-solid fa-check"></i><span data-i18n="serviceBackoffice.includes.item3">Filtros, búsquedas y estados</span></li>
+                        <li><i class="fa-solid fa-check"></i><span data-i18n="serviceBackoffice.includes.item4">Roles y permisos de acceso</span></li>
+                        <li><i class="fa-solid fa-check"></i><span data-i18n="serviceBackoffice.includes.item5">Indicadores y reportes básicos</span></li>
+                        <li><i class="fa-solid fa-check"></i><span data-i18n="serviceBackoffice.includes.item6">Historial y trazabilidad</span></li>
+                    </ul>
+                </article>
+                <article class="info-card">
+                    <span class="eyebrow" data-i18n="serviceBackoffice.result.eyebrow">Resultado</span>
+                    <h2 data-i18n="serviceBackoffice.result.title">Decisiones con mejor información.</h2>
+                    <p data-i18n="serviceBackoffice.result.description">La operación deja de depender de archivos personales o memoria informal y pasa a tener una fuente común, ordenada y consultable.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="service-content-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow" data-i18n="common.useCases">Ejemplos de uso</span>
+                    <h2 class="section-title" data-i18n="serviceBackoffice.examples.title">Herramientas internas</h2>
+                </div>
+            </div>
+            <div class="examples-grid">
+                <article class="example-card">
+                    <i class="fa-solid fa-list-check"></i>
+                    <h3 data-i18n="serviceBackoffice.examples.card1.title">Seguimiento operativo</h3>
+                    <p data-i18n="serviceBackoffice.examples.card1.description">Casos, pedidos o tareas con responsables, fechas, estados e historial de cambios.</p>
+                </article>
+                <article class="example-card">
+                    <i class="fa-solid fa-address-book"></i>
+                    <h3 data-i18n="serviceBackoffice.examples.card2.title">Gestión de clientes</h3>
+                    <p data-i18n="serviceBackoffice.examples.card2.description">Información, contactos, actividad y documentación reunidos en un mismo lugar.</p>
+                </article>
+                <article class="example-card">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <h3 data-i18n="serviceBackoffice.examples.card3.title">Paneles de control</h3>
+                    <p data-i18n="serviceBackoffice.examples.card3.description">Indicadores claros para observar volumen, tiempos, pendientes y evolución de la operación.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="service-content-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow" data-i18n="common.howWeWork">Cómo trabajamos</span>
+                    <h2 class="section-title" data-i18n="serviceBackoffice.process.title">Construido alrededor del equipo</h2>
+                </div>
+            </div>
+            <ol class="process-list">
+                <li><strong data-i18n="serviceBackoffice.process.step1.title">Diagnóstico</strong><span data-i18n="serviceBackoffice.process.step1.description">Entendemos datos, usuarios y decisiones importantes.</span></li>
+                <li><strong data-i18n="serviceBackoffice.process.step2.title">Modelo</strong><span data-i18n="serviceBackoffice.process.step2.description">Definimos la estructura y las reglas de operación.</span></li>
+                <li><strong data-i18n="serviceBackoffice.process.step3.title">Desarrollo</strong><span data-i18n="serviceBackoffice.process.step3.description">Creamos el panel por etapas y con casos reales.</span></li>
+                <li><strong data-i18n="serviceBackoffice.process.step4.title">Evolución</strong><span data-i18n="serviceBackoffice.process.step4.description">Medimos el uso y sumamos mejoras con criterio.</span></li>
+            </ol>
+        </section>
+
+        <section class="final-cta">
+            <span class="eyebrow" data-i18n="serviceBackoffice.cta.eyebrow">Más control, menos fricción</span>
+            <h2 data-i18n="common.talkProject">Hablemos de tu proyecto</h2>
+            <p data-i18n="serviceBackoffice.cta.description">Contanos cómo organiza hoy su operación tu equipo y diseñamos una herramienta a la medida del trabajo real.</p>
+            <a class="btn-primary" href="/contacto/?consulta=Herramientas%20de%20Back%20Office" data-i18n="common.talkProject">Hablemos de tu proyecto <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand" href="/">Fre<span>To</span>Ka <small>Lab</small></a>
+            <p data-i18n="footer.tagline">Soluciones digitales simples para problemas reales.</p>
+            <span>© 2026 FreToKa Lab</span>
+        </div>
+    </footer>
+
+    <script src="/assets/js/site.js"></script>
+</body>
+</html>

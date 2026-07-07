@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FreToKa Lab escucha tu problema, ordena la información y construye herramientas útiles para resolverlo.">
+    <title>Contacto | FreToKa Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body data-page="contact">
+    <header class="site-header">
+        <div class="nav-container">
+            <a class="brand" href="/" aria-label="FreToKa Lab, inicio" data-i18n-aria-label="brand.ariaRoot">Fre<span>To</span>Ka <small>Lab</small></a>
+            <div class="header-controls">
+                <nav aria-label="Navegación principal" data-i18n-aria-label="nav.ariaPrimary">
+                    <ul>
+                        <li><a href="/#inicio" data-i18n="nav.home">Inicio</a></li>
+                        <li><a href="/#servicios" data-i18n="nav.services">Servicios</a></li>
+                        <li><a href="/#laboratorio" data-i18n="nav.lab">El Lab</a></li>
+                    </ul>
+                </nav>
+                <div class="language-switcher" aria-label="Selector de idioma" data-i18n-aria-label="language.ariaLabel">
+                    <button type="button" class="language-option is-active" data-lang-option="es">🇦🇷 ES</button>
+                    <button type="button" class="language-option" data-lang-option="en">🇺🇸 EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-hero">
+            <div class="contact-hero-grid">
+                <div class="contact-hero-copy">
+                    <span class="eyebrow" data-i18n="contact.hero.eyebrow">Ordenemos tu información</span>
+                    <h1 data-i18n="contact.hero.title">Hablemos de tu proyecto</h1>
+                    <p data-i18n="contact.hero.description">Contanos qué proceso hoy te quita tiempo y buscamos una forma más simple de resolverlo.</p>
+                </div>
+                <aside class="contact-note-card">
+                    <span class="eyebrow">FreToKa Lab</span>
+                    <h2 data-i18n="contact.note.title">No venimos a venderte tecnología.</h2>
+                    <p data-i18n="contact.note.description">Venimos a entender qué te está frenando, ordenar el problema y pensar una herramienta útil para tu realidad.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="contact-layout">
+                <div class="contact-form-shell">
+                    <div class="contact-success" id="contact-success" hidden>
+                        <strong data-i18n-html="contact.success.line1"><i class="fa-solid fa-check" aria-hidden="true"></i> Consulta enviada.</strong>
+                        <p data-i18n="contact.success.line2">Gracias por escribirnos.</p>
+                        <p data-i18n="contact.success.line3">Nos contactaremos a la brevedad.</p>
+                    </div>
+
+                    <form class="contact-form-card" id="contact-form" action="https://formsubmit.co/fede.montoro1824@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="Nueva consulta desde FreToKa Lab">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_next" id="contact-next" value="">
+                        <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="contact-honeypot">
+
+                        <div class="contact-form-intro">
+                            <span class="eyebrow" data-i18n="contact.formIntro.eyebrow">Contanos qué te está frenando</span>
+                            <h2 data-i18n="contact.formIntro.title">Busquemos una solución útil</h2>
+                        </div>
+
+                        <div class="contact-form-grid">
+                            <label class="contact-field">
+                                <span data-i18n="contact.form.nameLabel">Nombre y apellido *</span>
+                                <input type="text" name="Nombre y apellido" autocomplete="name" required>
+                            </label>
+
+                            <label class="contact-field">
+                                <span data-i18n="contact.form.phoneLabel">Teléfono *</span>
+                                <input type="tel" name="Teléfono" autocomplete="tel" required>
+                            </label>
+
+                            <label class="contact-field">
+                                <span data-i18n="contact.form.emailLabel">Correo electrónico *</span>
+                                <input type="email" name="Correo electrónico" autocomplete="email" required>
+                            </label>
+
+                            <label class="contact-field">
+                                <span data-i18n="contact.form.topicLabel">Tipo de consulta *</span>
+                                <select class="contact-select" name="Tipo de consulta" id="contact-topic" required>
+                                    <option value="" selected disabled data-i18n="contact.form.topicPlaceholder">Elegí una opción</option>
+                                    <option value="Automatización de procesos" data-i18n="contact.form.topicAutomation">Automatización de procesos</option>
+                                    <option value="Herramientas de Back Office" data-i18n="contact.form.topicBackoffice">Herramientas de Back Office</option>
+                                    <option value="Digitalización de información" data-i18n="contact.form.topicDigitalization">Digitalización de información</option>
+                                    <option value="Sitio web o presencia digital" data-i18n="contact.form.topicWeb">Sitio web o presencia digital</option>
+                                    <option value="No estoy seguro, necesito asesoramiento" data-i18n="contact.form.topicGuidance">No estoy seguro, necesito asesoramiento</option>
+                                </select>
+                            </label>
+
+                            <label class="contact-field contact-field-full">
+                                <span data-i18n="contact.form.companyLabel">Empresa o negocio</span>
+                                <input type="text" name="Empresa o negocio" autocomplete="organization">
+                            </label>
+
+                            <label class="contact-field contact-field-full">
+                                <span data-i18n="contact.form.messageLabel">Mensaje *</span>
+                                <textarea name="Mensaje" rows="7" placeholder="Contanos qué necesitás o qué problema querés resolver." data-i18n-placeholder="contact.form.messagePlaceholder" required></textarea>
+                            </label>
+                        </div>
+
+                        <button class="btn-primary contact-submit" type="submit" data-i18n="contact.form.submit">
+                            Enviar consulta
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <aside class="contact-side-copy">
+                    <span class="eyebrow" data-i18n="contact.side.eyebrow">Cómo pensamos</span>
+                    <h2 data-i18n="contact.side.title">No vendemos cajas.</h2>
+                    <p data-i18n="contact.side.description">FreToKa entiende problemas, simplifica procesos y construye herramientas útiles para que tu equipo trabaje mejor.</p>
+                    <div class="contact-principles">
+                        <article class="contact-principle">
+                            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                            <h3 data-i18n="contact.side.card1.title">Ordenamos primero</h3>
+                            <p data-i18n="contact.side.card1.description">Antes de construir, entendemos cómo circula la información y dónde aparece la fricción.</p>
+                        </article>
+                        <article class="contact-principle">
+                            <i class="fa-solid fa-gears" aria-hidden="true"></i>
+                            <h3 data-i18n="contact.side.card2.title">Automatizamos con criterio</h3>
+                            <p data-i18n="contact.side.card2.description">No todo necesita una plataforma gigante. A veces alcanza con un sistema claro y bien pensado.</p>
+                        </article>
+                        <article class="contact-principle">
+                            <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                            <h3 data-i18n="contact.side.card3.title">Construimos herramientas útiles</h3>
+                            <p data-i18n="contact.side.card3.description">Lo importante no es la tecnología en sí, sino que te ayude a trabajar mejor todos los días.</p>
+                        </article>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand" href="/">Fre<span>To</span>Ka <small>Lab</small></a>
+            <p data-i18n="footer.tagline">Soluciones digitales simples para problemas reales.</p>
+            <span>© 2026 FreToKa Lab</span>
+        </div>
+    </footer>
+
+    <script src="/assets/js/site.js"></script>
+</body>
+</html>
