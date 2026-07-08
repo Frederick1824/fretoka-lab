@@ -641,9 +641,12 @@ nav a.active {
 }
 
 .service-hero.automation .service-hero-title {
-    font-size: clamp(3rem, 7vw, 5.8rem);
-    letter-spacing: -0.05em;
+    max-width: min(100%, 760px);
+    font-size: clamp(2.8rem, 4vw, 3.25rem);
+    letter-spacing: -0.06em;
     line-height: 0.9;
+    white-space: normal;
+    overflow-wrap: normal;
 }
 
 .service-hero.automation .service-hero-title span {
@@ -1292,7 +1295,7 @@ nav a.active {
     }
 
     .service-hero.automation .service-hero-title {
-        font-size: clamp(2.45rem, 9vw, 4rem);
+        font-size: clamp(1.45rem, 6vw, 3rem);
         white-space: normal;
     }
 
