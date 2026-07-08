@@ -83,30 +83,6 @@ Construimos herramientas útiles.
 
 ---
 
-# 📁 Estructura del proyecto
-
-```text
-FTK-Lab/
-│
-├── assets/
-│   ├── css/
-│   ├── js/
-│   ├── images/
-│   └── favicon/
-│
-├── contacto/
-│
-├── servicios/
-│   ├── automatizacion/
-│   ├── back-office/
-│   ├── digitalizacion/
-│   └── diseno-web/
-│
-└── index.html
-```
-
----
-
 # 📌 Estado del proyecto
 
 - ✅ Landing institucional
