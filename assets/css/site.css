@@ -76,6 +76,8 @@ a {
 }
 
 .brand {
+    display: inline-flex;
+    align-items: center;
     color: var(--text-main);
     font-family: "Syne", sans-serif;
     font-size: 24px;
@@ -84,6 +86,16 @@ a {
     line-height: 1;
     text-decoration: none;
     text-transform: uppercase;
+}
+
+.brand-logo {
+    width: auto;
+    height: 42px;
+    object-fit: contain;
+}
+
+.site-header .brand-logo {
+    height: 24px;
 }
 
 .brand span {
@@ -315,20 +327,9 @@ nav a.active {
     letter-spacing: -0.07em;
 }
 
-.hero-brand span {
-    margin-right: -0.02em;
-}
-
-.hero-brand .fre {
-    color: #f5f5f7;
-}
-
-.hero-brand .to {
-    color: #e63946;
-}
-
-.hero-brand .ka {
-    color: #9b7bff;
+.hero-brand-logo {
+    width: min(100%, clamp(18rem, 36vw, 30rem));
+    height: auto;
 }
 
 .hero-subtitle {

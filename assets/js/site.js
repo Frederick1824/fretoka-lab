@@ -1,38 +1,38 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const LANGUAGE_STORAGE_KEY = "fretoka-language";
+    const LANGUAGE_STORAGE_KEY = "ftk-lab-language";
     const page = document.body.dataset.page || "home";
 
     const translations = {
         es: {
             meta: {
                 home: {
-                    title: "FreToKa Lab | Pequeño Laboratorio, Grandes Soluciones",
-                    description: "FreToKa Lab crea soluciones web, digitalización, automatización y herramientas de back office para PyMEs y profesionales."
+                    title: "FTK Lab | Pequeño Laboratorio, Grandes Soluciones",
+                    description: "FTK Lab crea soluciones web, digitalización, automatización y herramientas de back office para PyMEs y profesionales."
                 },
                 "service-web": {
-                    title: "Diseño Web | FreToKa Lab",
-                    description: "Diseño web profesional de FreToKa Lab para marcas, profesionales y PyMEs."
+                    title: "Diseño Web | FTK Lab",
+                    description: "Diseño web profesional de FTK Lab para marcas, profesionales y PyMEs."
                 },
                 "service-digitalization": {
-                    title: "Digitalización | FreToKa Lab",
-                    description: "Digitalización de planillas, formularios y procesos manuales con FreToKa Lab."
+                    title: "Digitalización | FTK Lab",
+                    description: "Digitalización de planillas, formularios y procesos manuales con FTK Lab."
                 },
                 "service-automation": {
-                    title: "Automatización | FreToKa Lab",
-                    description: "Automatización de tareas, turnos, agendas y recordatorios con FreToKa Lab."
+                    title: "Automatización | FTK Lab",
+                    description: "Automatización de tareas, turnos, agendas y recordatorios con FTK Lab."
                 },
                 "service-backoffice": {
-                    title: "Back Office | FreToKa Lab",
-                    description: "Herramientas de back office para organizar información y controlar operaciones con FreToKa Lab."
+                    title: "Back Office | FTK Lab",
+                    description: "Herramientas de back office para organizar información y controlar operaciones con FTK Lab."
                 },
                 contact: {
-                    title: "Contacto | FreToKa Lab",
-                    description: "FreToKa Lab escucha tu problema, ordena la información y construye herramientas útiles para resolverlo."
+                    title: "Contacto | FTK Lab",
+                    description: "FTK Lab escucha tu problema, ordena la información y construye herramientas útiles para resolverlo."
                 }
             },
             text: {
-                "brand.ariaHome": "FreToKa Lab, inicio",
-                "brand.ariaRoot": "FreToKa Lab, inicio",
+                "brand.ariaHome": "FTK Lab, inicio",
+                "brand.ariaRoot": "FTK Lab, inicio",
                 "nav.ariaPrimary": "Navegación principal",
                 "language.ariaLabel": "Selector de idioma",
                 "nav.home": "Inicio",
@@ -175,9 +175,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 "serviceAutomation.result.eyebrow": "Resultado",
                 "serviceAutomation.result.title": "Menos seguimiento manual.",
                 "serviceAutomation.result.description": "El equipo recupera tiempo, disminuyen los olvidos y cada caso avanza con reglas claras y trazabilidad.",
-                "serviceAutomation.turnia.eyebrow": "Solución destacada de FreToKa Lab",
+                "serviceAutomation.turnia.eyebrow": "Solución destacada de FTK Lab",
                 "serviceAutomation.turnia.subtitle": "Gestión inteligente de turnos y agendas profesionales.",
-                "serviceAutomation.turnia.description": "TurnIA es una solución de FreToKa Lab pensada para profesionales, comercios y servicios que necesitan organizar turnos, horarios, clientes y recordatorios desde un sistema simple y claro.",
+                "serviceAutomation.turnia.description": "TurnIA es una solución de FTK Lab pensada para profesionales, comercios y servicios que necesitan organizar turnos, horarios, clientes y recordatorios desde un sistema simple y claro.",
                 "serviceAutomation.turnia.item1": "Reserva online",
                 "serviceAutomation.turnia.item2": "Gestión de disponibilidad",
                 "serviceAutomation.turnia.item3": "Recordatorios automáticos",
@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "contact.form.submit": "Enviar consulta",
                 "contact.side.eyebrow": "Cómo pensamos",
                 "contact.side.title": "No vendemos cajas.",
-                "contact.side.description": "FreToKa entiende problemas, simplifica procesos y construye herramientas útiles para que tu equipo trabaje mejor.",
+                "contact.side.description": "FTK Lab entiende problemas, simplifica procesos y construye herramientas útiles para que tu equipo trabaje mejor.",
                 "contact.side.card1.title": "Ordenamos primero",
                 "contact.side.card1.description": "Antes de construir, entendemos cómo circula la información y dónde aparece la fricción.",
                 "contact.side.card2.title": "Automatizamos con criterio",
@@ -280,33 +280,33 @@ document.addEventListener("DOMContentLoaded", () => {
         en: {
             meta: {
                 home: {
-                    title: "FreToKa Lab | Small Lab, Big Solutions",
-                    description: "FreToKa Lab builds web, digitalization, automation, and back-office solutions for SMBs and professionals."
+                    title: "FTK Lab | Small Lab, Big Solutions",
+                    description: "FTK Lab builds web, digitalization, automation, and back-office solutions for SMBs and professionals."
                 },
                 "service-web": {
-                    title: "Web Design | FreToKa Lab",
-                    description: "Professional web design by FreToKa Lab for brands, professionals, and growing businesses."
+                    title: "Web Design | FTK Lab",
+                    description: "Professional web design by FTK Lab for brands, professionals, and growing businesses."
                 },
                 "service-digitalization": {
-                    title: "Digitalization | FreToKa Lab",
+                    title: "Digitalization | FTK Lab",
                     description: "We turn spreadsheets, forms, and manual workflows into clearer digital tools."
                 },
                 "service-automation": {
-                    title: "Automation | FreToKa Lab",
-                    description: "Process automation, scheduling, reminders, and smarter workflows with FreToKa Lab."
+                    title: "Automation | FTK Lab",
+                    description: "Process automation, scheduling, reminders, and smarter workflows with FTK Lab."
                 },
                 "service-backoffice": {
-                    title: "Back Office | FreToKa Lab",
+                    title: "Back Office | FTK Lab",
                     description: "Internal tools to organize information, manage operations, and support better decisions."
                 },
                 contact: {
-                    title: "Contact | FreToKa Lab",
+                    title: "Contact | FTK Lab",
                     description: "Tell us what is slowing you down and we will help shape a simpler, more useful solution."
                 }
             },
             text: {
-                "brand.ariaHome": "FreToKa Lab, home",
-                "brand.ariaRoot": "FreToKa Lab, home",
+                "brand.ariaHome": "FTK Lab, home",
+                "brand.ariaRoot": "FTK Lab, home",
                 "nav.ariaPrimary": "Primary navigation",
                 "language.ariaLabel": "Language selector",
                 "nav.home": "Home",
@@ -449,9 +449,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 "serviceAutomation.result.eyebrow": "Outcome",
                 "serviceAutomation.result.title": "Less manual follow-up.",
                 "serviceAutomation.result.description": "Your team gets time back, missed steps go down, and each case moves forward with clear rules and traceability.",
-                "serviceAutomation.turnia.eyebrow": "Featured FreToKa Lab solution",
+                "serviceAutomation.turnia.eyebrow": "Featured FTK Lab solution",
                 "serviceAutomation.turnia.subtitle": "Smart scheduling and professional agenda management.",
-                "serviceAutomation.turnia.description": "TurnIA is a FreToKa Lab solution built for professionals, retailers, and service businesses that need a simple, clear way to organize appointments, schedules, clients, and reminders.",
+                "serviceAutomation.turnia.description": "TurnIA is an FTK Lab solution built for professionals, retailers, and service businesses that need a simple, clear way to organize appointments, schedules, clients, and reminders.",
                 "serviceAutomation.turnia.item1": "Online booking",
                 "serviceAutomation.turnia.item2": "Availability management",
                 "serviceAutomation.turnia.item3": "Automatic reminders",
@@ -542,7 +542,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "contact.form.submit": "Send inquiry",
                 "contact.side.eyebrow": "How we think",
                 "contact.side.title": "We do not sell boxes.",
-                "contact.side.description": "FreToKa understands problems, simplifies processes, and builds useful tools so your team can work better.",
+                "contact.side.description": "FTK Lab understands problems, simplifies processes, and builds useful tools so your team can work better.",
                 "contact.side.card1.title": "We organize first",
                 "contact.side.card1.description": "Before building anything, we understand how information moves and where friction shows up.",
                 "contact.side.card2.title": "We automate with judgment",
