@@ -332,17 +332,6 @@ nav a.active {
     height: auto;
 }
 
-.hero-subtitle {
-    max-width: 34rem;
-    margin-bottom: 1.5rem;
-    color: var(--text-main);
-    font-family: "Syne", sans-serif;
-    font-size: clamp(1.6rem, 3vw, 3rem);
-    font-weight: 700;
-    letter-spacing: -0.04em;
-    line-height: 1.03;
-}
-
 .hero-text p,
 .service-hero-copy > p {
     max-width: 34.375rem;
@@ -1278,11 +1267,6 @@ nav a.active {
 
     .service-hero-copy h1 {
         font-size: clamp(2.5rem, 12vw, 3.65rem);
-    }
-
-    .hero-subtitle {
-        max-width: 24rem;
-        font-size: clamp(1.6rem, 7vw, 2.25rem);
     }
 
     .hero-text p {

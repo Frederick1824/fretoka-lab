@@ -50,7 +50,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 "footer.tagline": "Soluciones digitales simples para problemas reales.",
 
                 "home.hero.eyebrow": "Tecnología aplicada a tu negocio",
-                "home.hero.subtitle": "Pequeño laboratorio,<br>grandes soluciones.",
                 "home.hero.description": "Unimos criterio humano, automatización e Inteligencia Artificial para simplificar procesos y crear herramientas útiles para PyMEs y profesionales.",
                 "home.hero.primaryCta": "Explorar servicios",
                 "home.hero.secondaryCta": "Entrar al Lab",
@@ -324,7 +323,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 "footer.tagline": "Simple digital solutions for real-world problems.",
 
                 "home.hero.eyebrow": "Technology applied to your business",
-                "home.hero.subtitle": "Small lab,<br>big solutions.",
                 "home.hero.description": "We combine human judgment, automation, and AI to simplify processes and build useful tools for SMBs and professionals.",
                 "home.hero.primaryCta": "Explore services",
                 "home.hero.secondaryCta": "Enter the Lab",
@@ -631,6 +629,10 @@ document.addEventListener("DOMContentLoaded", () => {
             if (typeof value === "string") {
                 element.setAttribute("aria-label", value);
             }
+        });
+
+        document.querySelectorAll("[data-logo-es][data-logo-en]").forEach((element) => {
+            element.setAttribute("src", element.dataset[lang === "en" ? "logoEn" : "logoEs"]);
         });
 
         document.querySelectorAll("[data-lang-option]").forEach((button) => {
